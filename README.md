@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[FriendsSince in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/FriendsSince)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # FriendsSince
 
 FriendsSince shows **Friends since YYYY-MM-DD** beside a friend's name in Sunbird on Windows x64. Right-click the person and choose **Friends since** for details. Switch off **Show dates beside names** in plugin settings for menu access only.
